@@ -1,3 +1,5 @@
+![gestao-juridica-local Preview](docs/preview.png)
+
 # Gestão Jurídica Local
 
 [![CI](https://github.com/marxb50/gestao-juridica-local/actions/workflows/ci.yml/badge.svg)](https://github.com/marxb50/gestao-juridica-local/actions/workflows/ci.yml)
